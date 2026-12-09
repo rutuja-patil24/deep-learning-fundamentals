@@ -29,7 +29,7 @@ Each notebook trains a 3-layer neural network to learn a non-linear function of 
 - Notebooks A–B: `y = sin(x1) + cos(x2) + 0.5·x3²`
 - Notebooks C–J: `y = 2·sin(x1) + 0.5·x2² + 0.3·x3³ + cos(x1·x2) + noise`
 
-Every notebook plots the training loss, actual vs. predicted values, and a 4D view of the data (three inputs on the axes, output as color).
+The notebooks plot the training loss, actual vs. predicted values, and "4D" views of the data and predictions (three inputs on the axes, output as color).
 
 | # | Implementation | What it shows | Colab |
 |---|---|---|---|
