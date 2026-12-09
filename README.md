@@ -58,4 +58,3 @@ The notebooks plot the training loss, actual vs. predicted values, and "4D" view
 
 Open any notebook in Google Colab and run all cells. They use synthetic data, so no downloads are needed.
 
-Completed for CMPE 258 (Deep Learning), MS Software Engineering, San José State University (Spring 2025).
